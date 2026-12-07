@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="aar-tittel aar-besk" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title id="aar-tittel">Høytider gjennom året</title>
+  <desc id="aar-besk">Årshjul med de tolv månedene, januar øverst og med klokka. Markert: vesak i mai, divali i oktober–november, hanukka i slutten av november og desember, vintersolverv 21. eller 22. desember og jul 25. desember. En stiplet pil inne i hjulet viser at id al-fitr og id al-adha flytter seg rundt hele året, omtrent elleve dager tidligere hvert år, fordi islam følger en månekalender. Vintermånedene er tonet blått og sommermånedene gult.</desc>
+
+  <defs>
+    <marker id="pil-id" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#5b3a8c"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="800" fill="#faf6ee"/>
+
+  <!-- månedsring -->
+  <circle cx="400" cy="400" r="225" fill="none" stroke="#ffffff" stroke-width="70"/>
+  <path d="M287.5 205.1 A225 225 0 0 1 594.9 287.5" fill="none" stroke="#e3e9f4" stroke-width="70"/>
+  <path d="M512.5 594.9 A225 225 0 0 1 205.1 512.5" fill="none" stroke="#fdf3d7" stroke-width="70"/>
+  <circle cx="400" cy="400" r="260" fill="none" stroke="#e2dccf" stroke-width="2"/>
+  <circle cx="400" cy="400" r="190" fill="none" stroke="#e2dccf" stroke-width="2"/>
+  <g stroke="#e2dccf" stroke-width="2">
+    <line x1="400" y1="140" x2="400" y2="210"/>
+    <line x1="530" y1="174.8" x2="495" y2="235.5"/>
+    <line x1="625.2" y1="270" x2="564.5" y2="305"/>
+    <line x1="660" y1="400" x2="590" y2="400"/>
+    <line x1="625.2" y1="530" x2="564.5" y2="495"/>
+    <line x1="530" y1="625.2" x2="495" y2="564.5"/>
+    <line x1="400" y1="660" x2="400" y2="590"/>
+    <line x1="270" y1="625.2" x2="305" y2="564.5"/>
+    <line x1="174.8" y1="530" x2="235.5" y2="495"/>
+    <line x1="140" y1="400" x2="210" y2="400"/>
+    <line x1="174.8" y1="270" x2="235.5" y2="305"/>
+    <line x1="270" y1="174.8" x2="305" y2="235.5"/>
+  </g>
+  <g font-size="16" fill="#1f2430" text-anchor="middle">
+    <text x="458.2" y="188.7">januar</text>
+    <text x="559.1" y="246.9">februar</text>
+    <text x="617.3" y="347.8">mars</text>
+    <text x="617.3" y="464.2">april</text>
+    <text x="559.1" y="565.1">mai</text>
+    <text x="458.2" y="623.3">juni</text>
+    <text x="341.8" y="623.3">juli</text>
+    <text x="240.9" y="565.1">august</text>
+    <text x="182.7" y="464.2">september</text>
+    <text x="182.7" y="347.8">oktober</text>
+    <text x="240.9" y="246.9">november</text>
+    <text x="328" y="190">desember</text>
+  </g>
+
+  <!-- perioder (bånd utenfor ringen) -->
+  <g fill="none" stroke-width="14" stroke-linecap="round">
+    <path d="M644.2 541 A282 282 0 0 1 541 644.2" stroke="#2d5a4a"/>
+    <path d="M126.4 331.8 A282 282 0 0 1 199.2 202" stroke="#c8641e"/>
+    <path d="M250.6 160.9 A282 282 0 0 1 409.8 118.2" stroke="#1d4e89"/>
+  </g>
+
+  <!-- enkeltdager -->
+  <line x1="357.5" y1="143.5" x2="362.1" y2="171.1" stroke="#14213d" stroke-width="4"/>
+  <circle cx="357.5" cy="143.5" r="8" fill="#f2b84b" stroke="#14213d" stroke-width="2.5"/>
+  <line x1="372.8" y1="141.4" x2="375.7" y2="169.3" stroke="#a4243b" stroke-width="4"/>
+  <circle cx="372.8" cy="141.4" r="8" fill="#a4243b" stroke="#ffffff" stroke-width="2.5"/>
+
+  <!-- etiketter med linjer -->
+  <g stroke="#55606f" stroke-width="1.5" fill="none">
+    <polyline points="372.8,133 392,74 400,74"/>
+    <polyline points="357.5,135 320,74 300,74"/>
+    <polyline points="277.9,138.1 210,114 198,114"/>
+    <polyline points="147.2,259.9 112,236 104,236"/>
+    <polyline points="604.4,604.4 640,650 650,650"/>
+  </g>
+  <g font-size="17" fill="#1f2430">
+    <text x="404" y="70"><tspan font-weight="700" fill="#a4243b">Jul</tspan> · 25. desember</text>
+    <text x="296" y="70" text-anchor="end"><tspan font-weight="700">Vintersolverv</tspan> · 21./22. des.</text>
+    <text x="194" y="110" text-anchor="end"><tspan font-weight="700" fill="#1d4e89">Hanukka</tspan> · nov./des.</text>
+    <text x="100" y="222" text-anchor="end" font-weight="700" fill="#b0561a">Divali</text>
+    <text x="100" y="242" text-anchor="end">okt./nov.</text>
+    <text x="654" y="646" font-weight="700" fill="#2d5a4a">Vesak</text>
+    <text x="654" y="666">mai</text>
+  </g>
+
+  <!-- id flytter seg -->
+  <path d="M557.6 427.8 A160 160 0 1 0 538.6 480" fill="none" stroke="#5b3a8c" stroke-width="4" stroke-dasharray="12 9" marker-end="url(#pil-id)"/>
+  <g text-anchor="middle" fill="#1f2430">
+    <text x="400" y="372" font-size="24" font-weight="700" fill="#5b3a8c">id flytter seg</text>
+    <text x="400" y="402" font-size="16">id al-fitr og id al-adha</text>
+    <text x="400" y="426" font-size="16">kommer ca. 11 dager</text>
+    <text x="400" y="450" font-size="16">tidligere hvert år</text>
+    <text x="400" y="474" font-size="14" fill="#55606f">(månekalender)</text>
+  </g>
+
+  <!-- tegnforklaring -->
+  <g font-size="15" fill="#1f2430">
+    <rect x="60" y="730" width="22" height="16" rx="3" fill="#e3e9f4" stroke="#e2dccf"/>
+    <text x="90" y="743">vinter (nordlige halvkule)</text>
+    <rect x="300" y="730" width="22" height="16" rx="3" fill="#fdf3d7" stroke="#e2dccf"/>
+    <text x="330" y="743">sommer</text>
+    <line x1="430" y1="738" x2="480" y2="738" stroke="#5b3a8c" stroke-width="4" stroke-dasharray="10 7"/>
+    <text x="490" y="743">flytter seg gjennom året</text>
+  </g>
+  <text x="400" y="778" text-anchor="middle" font-size="14" fill="#55606f">Omtrentlige tidspunkter – datoene for hanukka, divali og vesak varierer fra år til år.</text>
+</svg>

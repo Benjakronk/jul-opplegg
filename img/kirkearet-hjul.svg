@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="hjul-tittel hjul-besk" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title id="hjul-tittel">Kirkeårshjulet</title>
+  <desc id="hjul-besk">Forenklet hjul som viser kirkeårets tider med liturgiske farger, med klokka fra toppen: advent (fiolett), jul (hvit og gull, framhevet), åpenbaringstid (grønn), faste (fiolett), påske (hvit), pinse (rød) og treenighetstid (grønn). Kirkeåret begynner første søndag i advent. Sektorene er ikke i målestokk.</desc>
+
+  <defs>
+    <marker id="pil" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#55606f"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="800" fill="#faf6ee"/>
+
+  <!-- retningspil rundt hjulet -->
+  <path d="M430 66 A335 335 0 0 1 640 160" fill="none" stroke="#55606f" stroke-width="3" marker-end="url(#pil)"/>
+  <text x="400" y="52" text-anchor="middle" font-size="18" fill="#1f2430" font-weight="600">Start: 1. søndag i advent</text>
+
+  <g stroke="#faf6ee" stroke-width="4" stroke-linejoin="round">
+    <!-- Advent 0–40° -->
+    <path d="M400 100 A300 300 0 0 1 592.8 170.2 L483.6 300.4 A130 130 0 0 0 400 270 Z" fill="#5b3a8c"/>
+    <!-- Åpenbaringstid 90–130° -->
+    <path d="M700 400 A300 300 0 0 1 629.8 592.8 L499.6 483.6 A130 130 0 0 0 530 400 Z" fill="#3e7458"/>
+    <!-- Faste 130–175° -->
+    <path d="M629.8 592.8 A300 300 0 0 1 426.2 698.9 L411.3 529.5 A130 130 0 0 0 499.6 483.6 Z" fill="#5b3a8c"/>
+    <!-- Påske 175–225° -->
+    <path d="M426.2 698.9 A300 300 0 0 1 187.9 612.1 L308.1 491.9 A130 130 0 0 0 411.3 529.5 Z" fill="#ffffff" stroke="#e2dccf"/>
+    <!-- Pinse 225–250° -->
+    <path d="M187.9 612.1 A300 300 0 0 1 118.1 502.6 L277.8 444.5 A130 130 0 0 0 308.1 491.9 Z" fill="#a4243b"/>
+    <!-- Treenighetstid 250–360° -->
+    <path d="M118.1 502.6 A300 300 0 0 1 400 100 L400 270 A130 130 0 0 0 277.8 444.5 Z" fill="#2d5a4a"/>
+  </g>
+
+  <!-- Jul 40–90°, framhevet og løftet ut -->
+  <g transform="translate(14 -6.5)">
+    <path d="M592.8 170.2 A300 300 0 0 1 700 400 L530 400 A130 130 0 0 0 483.6 300.4 Z" fill="#fffaf0" stroke="#f2b84b" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M622 238 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z" fill="#f2b84b"/>
+    <text x="596" y="318" text-anchor="middle" font-size="30" font-weight="700" fill="#14213d">Jul</text>
+    <text x="596" y="342" text-anchor="middle" font-size="15" fill="#1f2430">24. des.–6. jan.</text>
+  </g>
+
+  <!-- etiketter -->
+  <g text-anchor="middle" font-weight="700">
+    <text x="474" y="200" font-size="22" fill="#ffffff">Advent</text>
+    <text x="606" y="470" font-size="19" fill="#ffffff">Åpenbarings-</text>
+    <text x="606" y="492" font-size="19" fill="#ffffff">tid</text>
+    <text x="500" y="592" font-size="22" fill="#ffffff">Faste</text>
+    <text x="328" y="604" font-size="22" fill="#14213d">Påske</text>
+    <text x="214" y="520" font-size="20" fill="#ffffff">Pinse</text>
+    <text x="232" y="276" font-size="22" fill="#ffffff">Treenighetstid</text>
+  </g>
+  <g text-anchor="middle" font-size="15">
+    <text x="474" y="222" fill="#ffffff">4 søndager</text>
+    <text x="500" y="614" fill="#ffffff">40 dager</text>
+    <text x="328" y="626" fill="#1f2430">fram til pinse</text>
+    <text x="232" y="300" fill="#ffffff">sommer og høst</text>
+  </g>
+
+  <!-- midten -->
+  <circle cx="400" cy="400" r="118" fill="#14213d"/>
+  <text x="400" y="392" text-anchor="middle" font-size="30" font-weight="700" fill="#f2b84b" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif">Kirkeåret</text>
+  <text x="400" y="422" text-anchor="middle" font-size="16" fill="#faf6ee">kirkens kalender</text>
+
+  <!-- tegnforklaring -->
+  <g font-size="16" fill="#1f2430">
+    <rect x="40" y="726" width="18" height="18" rx="3" fill="#5b3a8c"/><text x="64" y="740">fiolett: forberedelse</text>
+    <rect x="232" y="726" width="18" height="18" rx="3" fill="#fffaf0" stroke="#f2b84b" stroke-width="2"/><text x="256" y="740">hvit/gull: fest</text>
+    <rect x="390" y="726" width="18" height="18" rx="3" fill="#a4243b"/><text x="414" y="740">rød: Ånden</text>
+    <rect x="520" y="726" width="18" height="18" rx="3" fill="#2d5a4a"/><text x="544" y="740">grønn: vekst, hverdag</text>
+  </g>
+  <text x="400" y="776" text-anchor="middle" font-size="14" fill="#55606f">Forenklet framstilling – sektorene er ikke i målestokk.</text>
+</svg>
